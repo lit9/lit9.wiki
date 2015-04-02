@@ -1,4 +1,6 @@
-### **Welcome to the lit9 wiki!**
+![](http://icaro.sysack.org/lit9/images/icon.png)
+
+### **Welcome to the LiT9 wiki!**
 
 Lit9 is an open source human computer interface; its main goal is to interact with a Linux system using a standard TV remote control as an input device.
 It is based on LIRC and it uses standard Xlib native functions to simulate mouse and keyboard (by means of predictive text technology) on the X Window System. 
