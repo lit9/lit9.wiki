@@ -1,6 +1,6 @@
 ### **Welcome to the lit9 wiki!**
 
-Lit9 is an open source human computer interface; its main goal is to interact with a Linux system using a standard TV remote control as an input device.
+Lit90 is an open source human computer interface; its main goal is to interact with a Linux system using a standard TV remote control as an input device.
 It is based on LIRC and it uses standard Xlib native functions to simulate mouse and keyboard (by means of predictive text technology) on the X Window System. 
 It currently works on Ubuntu 9.x/10.x; it is tested with a standard MCE Kit (remote control and receiver) and with a generic remote control (Toshiba_CT-90287-TV), with USB-UIRT2 as receiver.
 
